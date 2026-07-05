@@ -1,0 +1,6 @@
+Fig S2: Training data statistics for the Cr diffusion model.
+(a) Size distribution: 2097 Cr structures across N=3-25. Green: N<=13 (765), Orange: N>=14 (1332).
+(b) Formation energy by size: mean +/- 1 std. E_form generally decreases (more negative) with increasing N.
+(c) N=13 E_form distribution: 115 structures, range [-1.10, -0.01] eV/atom.
+(d) All-size E_form distribution: 2097 structures, range [-1.42, 2.29] eV/atom.
+MACE single-point energies on DFT-relaxed geometries.

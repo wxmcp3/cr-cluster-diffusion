@@ -1,0 +1,5 @@
+size,13,17,20,23
+model_steps_mean,75,82,101,121
+model_steps_std,36,21,33,31
+random_steps_mean,140,146,169,167
+random_steps_std,34,33,20,19

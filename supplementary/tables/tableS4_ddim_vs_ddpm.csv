@@ -1,0 +1,5 @@
+Method,N,Best_Eform,Good%,Delta_True_Best,Notes
+DDIM,23,-1.7066,95%,+0.1150,"Deterministic, does not reach global optimum"
+DDPM,23,-1.7066,95%,+0.1150,"Stochastic, same as DDIM (2026-06-07 verified)"
+DDIM,13,-1.7964,95%,+0.0004,DDIM sufficient for all sizes
+DDPM,13,-1.8029,95%,-0.0061,Stochastic best at N=13

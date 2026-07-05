@@ -1,0 +1,1 @@
+Fig 2: MAIN FIGURE. Reliability advantage of diffusion model over random search. Panel (a): Strict-OK rate (converged, min_d>1.5, E_form>-3.0). Model maintains 88-100% while random drops from 49% (N=13) to 7% (N=23). Ratio grows from 1.9x to 13.6x. Panel (b): Collapse rate. Model 0-8% (N=17: 8%, N=23: 2%), random 25-50%. Data: comprehensive_test.py, 60 samples per size.

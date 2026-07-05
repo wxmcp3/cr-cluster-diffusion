@@ -1,0 +1,11 @@
+Fig 7 (main text) source data: hold-out generalization details at N=13. (Folder formerly named figS5 under an earlier SI numbering; the fine-tuning loss is SI Figure S5.)
+
+(a) Fine-tuning loss (REAL DATA): Model fine-tuned for 500 epochs (lr=5e-5) on 80% N=13 data (best 20% held out, 92 training structures). Loss fluctuates around 0.15-0.18 without clear downward trend — model was already well-converged.
+
+(b) Pooled hit rates with 95% CI error bars: Hold-out (X, 2.4%), Full (Y, 4.0%), Random (Z, 0.7%).
+X/Z = 3.7×: model that never saw best structures outperforms random by 3.7-fold.
+X/Y = 0.6×: hold-out retains 61% of full model hit rate.
+Fisher exact p = 0.055 (two-sided): trend-level, NOT statistically significant at p<0.05.
+3 seeds × 150 samples each = 450 total per method. Strict filtering: min_d>1.5Å, E_form>-3.0 eV/atom, converged=True.
+
+Data sources: Panel (a): fresh fine-tuning run (June 2026). Panel (b): n13_multiseed.py (3 seeds).

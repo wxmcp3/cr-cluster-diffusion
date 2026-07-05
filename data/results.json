@@ -1,0 +1,256 @@
+{
+  "paper": "Diffusion Model as Efficient Cluster Generator",
+  "element": "Cr",
+  "model": "cfg_cr_2097_nf256_l6 (N=3-25, nf=256, n_layers=6, 2000ep)",
+  "generated_by": "consolidate_results.py (from relaxed XYZ data, strict filter)",
+  "reliability": {
+    "N13": {
+      "model_good_pct": 95,
+      "model_collapse_pct": 0,
+      "random_good_pct": 49,
+      "random_collapse_pct": 25,
+      "ratio": 1.9,
+      "n_samples": 60,
+      "sampling_method": "DDIM"
+    },
+    "N17": {
+      "model_good_pct": 88,
+      "model_collapse_pct": 8,
+      "random_good_pct": 32,
+      "random_collapse_pct": 38,
+      "ratio": 2.8,
+      "n_samples": 60,
+      "sampling_method": "DDIM"
+    },
+    "N20": {
+      "model_good_pct": 100,
+      "model_collapse_pct": 0,
+      "random_good_pct": 23,
+      "random_collapse_pct": 45,
+      "ratio": 4.3,
+      "n_samples": 60,
+      "sampling_method": "DDPM"
+    },
+    "N23": {
+      "model_good_pct": 95,
+      "model_collapse_pct": 2,
+      "random_good_pct": 7,
+      "random_collapse_pct": 50,
+      "ratio": 13.6,
+      "n_samples": 60,
+      "sampling_method": "DDIM",
+      "_ddpm_audit": "DDPM 200-sample verification (2026-06-07): best=-1.7069, same as DDIM. DDPM does NOT improve over DDIM at N=23."
+    }
+  },
+  "relaxation_steps": {
+    "N13": {
+      "model_mean": 75,
+      "model_std": 36,
+      "random_mean": 140,
+      "random_std": 34,
+      "saving_pct": 47
+    },
+    "N17": {
+      "model_mean": 82,
+      "model_std": 21,
+      "random_mean": 146,
+      "random_std": 33,
+      "saving_pct": 44
+    },
+    "N20": {
+      "model_mean": 101,
+      "model_std": 33,
+      "random_mean": 169,
+      "random_std": 20,
+      "saving_pct": 40
+    },
+    "N23": {
+      "model_mean": 121,
+      "model_std": 31,
+      "random_mean": 167,
+      "random_std": 19,
+      "saving_pct": 28
+    }
+  },
+  "global_optimum": {
+    "N13": {
+      "true_best": -1.7968,
+      "model_best": -1.8029,
+      "delta": -0.0061,
+      "sampling": "DDPM",
+      "reaches": true
+    },
+    "N17": {
+      "true_best": -1.8372,
+      "model_best": -1.7955,
+      "delta": 0.0416,
+      "sampling": "DDIM",
+      "reaches": false,
+      "note": "magic number, asymmetric structure (4 atoms CN=1)"
+    },
+    "N20": {
+      "true_best": -1.671,
+      "model_best": -1.671,
+      "delta": 0.0,
+      "sampling": "DDPM",
+      "reaches": true
+    },
+    "N23": {
+      "true_best": -1.8216,
+      "model_best": -1.7066,
+      "delta": 0.115,
+      "sampling": "DDIM",
+      "reaches": false,
+      "_ddpm_audit": "200-sample DDPM run gave same result (best=-1.7069, \u0394=+0.1146). DDPM does not improve over DDIM at N=23. The -1.8147 claim is NOT reproducible."
+    }
+  },
+  "generalization_N13": {
+    "holdout_hits": 11,
+    "holdout_n": 450,
+    "holdout_rate": 0.0244,
+    "full_hits": 18,
+    "full_n": 450,
+    "full_rate": 0.04,
+    "random_hits": 3,
+    "random_n": 450,
+    "random_rate": 0.0067,
+    "XZ_ratio": 3.67,
+    "XY_ratio": 0.61,
+    "fisher_p_two_sided": 0.055,
+    "fisher_p_one_sided": 0.028,
+    "n_seeds": 3,
+    "per_seed_n": 150,
+    "ci_95_holdout": [
+      0.01,
+      0.039
+    ],
+    "ci_95_full": [
+      0.022,
+      0.058
+    ],
+    "ci_95_random": [
+      0.0,
+      0.014
+    ],
+    "_source": "n13_multiseed.py (3 seeds \u00d7 150 samples strict-filtered)"
+  },
+  "dft_validation": {
+    "method": "GPAW 25.7.0 PW(400) PBE spinpol MixerSum FermiDirac(0.3)",
+    "cr_bulk_ref_per_atom": -9.335765,
+    "cr_bulk_method": "BCC a=2.88A, 8x8x8 kpts, spinpol, 9s",
+    "n_structures": 8,
+    "total_wall_time_hr": 14.8,
+    "structures": [
+      {
+        "label": "N13_model",
+        "n_atoms": 13,
+        "e_dft": -69.7331,
+        "e_form": 3.9717,
+        "mace_ef": -1.8029,
+        "delta": 5.7746,
+        "converged": true,
+        "n_iter": 268,
+        "minutes": 55
+      },
+      {
+        "label": "N13_train",
+        "n_atoms": 13,
+        "e_dft": -70.9277,
+        "e_form": 3.8798,
+        "mace_ef": -1.7968,
+        "delta": 5.6766,
+        "converged": true,
+        "n_iter": 344,
+        "minutes": 69
+      },
+      {
+        "label": "N17_model",
+        "n_atoms": 17,
+        "e_dft": -120.4021,
+        "e_form": 2.2533,
+        "mace_ef": -1.7955,
+        "delta": 4.0488,
+        "converged": false,
+        "n_iter": 500,
+        "minutes": 82,
+        "note": "energy+density converged, eigenvalues not converged within 500 iter"
+      },
+      {
+        "label": "N17_train",
+        "n_atoms": 17,
+        "e_dft": -125.4768,
+        "e_form": 1.9548,
+        "mace_ef": -1.8372,
+        "delta": 3.7919,
+        "converged": false,
+        "n_iter": 500,
+        "minutes": 100,
+        "note": "energy+density converged"
+      },
+      {
+        "label": "N20_train",
+        "n_atoms": 20,
+        "e_dft": -146.4751,
+        "e_form": 2.012,
+        "mace_ef": -1.671,
+        "delta": 3.683,
+        "converged": false,
+        "n_iter": 500,
+        "minutes": 132,
+        "note": "energy+density converged"
+      },
+      {
+        "label": "N20_model",
+        "n_atoms": 20,
+        "e_dft": -145.8381,
+        "e_form": 2.0439,
+        "mace_ef": -1.671,
+        "delta": 3.7149,
+        "converged": false,
+        "n_iter": 500,
+        "minutes": 136,
+        "note": "energy+density converged"
+      },
+      {
+        "label": "N23_train",
+        "n_atoms": 23,
+        "e_dft": -160.358,
+        "e_form": 2.3637,
+        "mace_ef": -1.8216,
+        "delta": 4.1853,
+        "converged": false,
+        "n_iter": 500,
+        "minutes": 133,
+        "note": "energy+density converged"
+      },
+      {
+        "label": "N23_model",
+        "n_atoms": 23,
+        "e_dft": -166.4913,
+        "e_form": 2.097,
+        "mace_ef": -1.6954,
+        "delta": 3.7924,
+        "converged": false,
+        "n_iter": 500,
+        "minutes": 178,
+        "note": "energy+density converged"
+      }
+    ],
+    "key_finding": "PBE systematically gives positive E_form (cluster less stable than bulk), while MACE gives negative E_form. PBE vs MACE delta decreases from +5.77 (N=13) to +3.68-3.79 (N=20-23), suggesting PBE error reduces with cluster size. This is consistent with PBE's known underbinding of transition metal clusters due to self-interaction error in localized d orbitals."
+  },
+  "limitations": [
+    "N=17: model collapse 8%, true best not reached (magic number)",
+    "N=23: model best \u0394=+0.115, does not reach global optimum",
+    "Hold-out only tested at N=13 (fine-tuning from full model)",
+    "Cross-size generalization not demonstrated",
+    "DFT PBE validation completed (8 structures, 4 sizes x 2 types each); PBE underbinds Cr clusters (\u0394=+3.7-5.8 eV/atom vs MACE). DFT+U needed for quantitative DFT validation.",
+    "Single element (Cr) only",
+    "Small hit counts in hold-out (11 vs 3)"
+  ],
+  "filter_criteria": {
+    "strict_min_d": 1.5,
+    "strict_e_low": -3.0,
+    "require_converged": true,
+    "hit_tolerance": 0.01
+  }
+}

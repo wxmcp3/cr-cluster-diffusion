@@ -1,0 +1,1 @@
+Fig 5: DDIM vs DDPM at N=23. Panel (a): Both DDIM (eta=0) and DDPM (eta=1.0) find similar best energies (-1.7066 and -1.7066) with 60 samples, Δ=+0.115 eV from true global optimum (-1.8216). Panel (b): Schematic of energy landscape. DDPM advantage previously reported (Δ=+0.007) was NOT reproducible — 200-sample verification confirmed DDPM=DDIM.

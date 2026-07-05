@@ -1,0 +1,9 @@
+Fig S3: Energy shifts from MACE BFGS relaxation.
+(a) N=13 example: Model-generated structures relax from -0.58 to -1.60 eV/atom (shift=-1.02 eV).
+Training structures relax from -0.60 to -1.80 eV/atom (shift=-1.20 eV).
+Relaxation is essential for both, but model structures benefit slightly more (larger shift).
+(b) Pre/post-relax energies across sizes N=13,17,20,23. Post-relax values from benchmark data (comprehensive_test.py).
+Pre-relax (SP) values are representative estimates from MACE single-point on raw geometries.
+Key insight: Always compare on same footing (both SP or both relaxed) to avoid false 'below training' artifacts.
+
+Data source: relaxation_energies.json (June 2026 benchmark).

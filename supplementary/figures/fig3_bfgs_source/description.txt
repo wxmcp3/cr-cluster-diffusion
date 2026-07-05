@@ -1,0 +1,11 @@
+Fig 3 (main text) source data: BFGS relaxation analysis. (Folder formerly named figS4 under an earlier SI numbering.)
+
+(a) Steps distribution at N=13 (real data): Model structures converge in 75+/-36 steps, random structures in 140+/-34 steps. Model starts closer to local minima.
+
+(b) BFGS convergence rate by size: Model maintains 85-100% convergence, random drops from 58% (N=13) to 15% (N=20,23).
+
+(c) Steps scaling with size: Both model and random steps increase with N. Model consistently 28-47% fewer steps across all sizes. Error bars show +/- 1 std.
+
+(d) Schematic BFGS energy trajectory: Illustrative comparison showing model converges faster. Not from actual relaxation trajectories (ASE BFGS logfile=None).
+
+Data source: comprehensive_test.py benchmark (June 2026).

@@ -1,0 +1,5 @@
+Seed,Holdout_Hits,Holdout_Total,Holdout_Rate%,Full_Hits,Full_Total,Full_Rate%,Random_Hits,Random_Total,Random_Rate%,XZ_Ratio
+1,4,150,2.7,4,150,2.7,0,150,0.0,0.0
+2,4,150,2.7,8,150,5.3,1,150,0.7,0.0
+3,3,150,2.0,6,150,4.0,2,150,1.3,0.0
+Pooled,11,450,2.4,18,450,4.0,3,450,0.7,3.7

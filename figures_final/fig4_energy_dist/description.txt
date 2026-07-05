@@ -1,0 +1,1 @@
+Fig 4: Relaxed energy distributions for model-generated and random structures. Green dashed line: training global optimum (canonical TRUE_BEST). Blue dotted line: model best (canonical MODEL_BEST from results.json). Individual histogram data: real (comprehensive_test.py). Model consistently produces tighter distributions centered near the global optimum.

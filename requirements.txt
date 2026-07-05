@@ -1,0 +1,5 @@
+numpy>=1.24
+matplotlib>=3.7
+Pillow>=10.0
+# optional, only for the editable Figure-1 PPTX:
+# python-pptx>=1.0

@@ -1,0 +1,5 @@
+N,Model_Good%,Random_Good%,Good_Ratio,Model_Collapse%,Random_Collapse%,Model_Steps,Model_Steps_Std,Random_Steps,Random_Steps_Std,Step_Saving%,True_Best_Eform,Model_Best_Eform,Delta_Eform
+13,95,49,1.9,0,25,75,36,140,34,47,-1.7968,-1.8029,-0.0061
+17,88,32,2.8,8,38,82,21,146,33,44,-1.8372,-1.7955,+0.0417
+20,100,23,4.3,0,45,101,33,169,20,40,-1.6710,-1.6710,+0.0000
+23,95,7,13.6,2,50,121,31,167,19,28,-1.8216,-1.7066,+0.1150

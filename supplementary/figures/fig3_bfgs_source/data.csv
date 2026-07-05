@@ -1,0 +1,12 @@
+panel,description,values
+a,model_steps_individual,"[66, 67, 53, 55, 107, 79, 49, 46, 70, 70, 64, 53, 52, 130, 62, 66, 58, 76, 88, 130, 72, 51, 43, 109, 86, 68, 88, 97, 115, 70, 47, 70, 65, 119, 80, 81, 96, 98, 55, 65, 59, 48, 46, 56, 77, 67, 64, 53, 68, 114, 53, 50, 34, 58, 47, 51, 53, 41, 69, 45]"
+a,random_steps_individual,"[129, 180, 134, 145, 184, 139, 110, 160, 164, 100, 107, 183, 183, 133, 178, 121, 73, 146, 138, 155, 147, 175, 117, 140, 84, 183, 90, 195, 145, 145, 198, 104, 96, 125, 92]"
+c,N,"[13, 17, 20, 23]"
+c,model_steps_mean,"[75, 82, 101, 121]"
+c,model_steps_std,"[36, 21, 33, 31]"
+c,random_steps_mean,"[140, 146, 169, 167]"
+c,random_steps_std,"[34, 33, 20, 19]"
+b,N,"[13, 17, 20, 23]"
+b,model_conv_pct,"[100, 85, 100, 100]"
+b,random_conv_pct,"[58, 25, 15, 15]"
+d,note,"Schematic illustration, not actual BFGS trajectory (ASE BFGS does not record intermediate steps)"

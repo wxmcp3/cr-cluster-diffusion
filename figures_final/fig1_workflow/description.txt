@@ -1,0 +1,1 @@
+Fig 1: Workflow + overview. Panel (a): generation pipeline schematic. Panel (b): Strict-OK rate model vs random across sizes. Panel (c): BFGS relaxation steps. All data from comprehensive_test.py (60+ samples per size).

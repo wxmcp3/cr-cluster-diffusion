@@ -1,0 +1,27 @@
+=== DFT Calculation Parameters ===,,
+Parameter,Value,Note
+DFT code,GPAW 25.7.0,Grid-based Projector-Augmented Wave
+Basis,PW(400),Plane wave cutoff 400 eV
+XC functional,PBE,Perdew-Burke-Ernzerhof GGA
+Spin polarization,Yes,AFM initial guess +/-4.0 muB alternating
+Occupations,FermiDirac(0.3),Smearing 0.3 eV (critical for SCF convergence)
+Mixer,"MixerSum(beta=0.03, nmaxold=5, weight=30)",Essential: default Mixer failed with 9 eV oscillations
+Max SCF iterations,500,"2/8 fully converged, 6/8 energy+density converged"
+Cell,"Size-dependent, +16 A vacuum, PBC=False","Isolated cluster, no periodic images"
+k-points,Gamma-point only,Non-periodic system
+,,
+Cr bulk reference,-9.3358 eV/atom,"BCC a=2.88 A, 8x8x8 kpts, spinpol, 9s"
+E_form formula,(E_cluster - N x E_bulk)/N,Positive = cluster less stable than bulk
+,,
+=== All 8 Structure Results ===,,
+Label,N,E_DFT_total_eV,DFT_E_form,MACE_E_form,Delta,Converged,Iterations,Minutes
+N13_model,13,-69.7331,+3.9717,-1.8029,+5.7746,FULL,268,55
+N13_train,13,-70.9277,+3.8798,-1.7968,+5.6766,FULL,344,69
+N17_model,17,-120.4021,+2.2533,-1.7955,+4.0488,ENERGY_OK,500,82
+N17_train,17,-125.4768,+1.9548,-1.8372,+3.7919,ENERGY_OK,500,100
+N20_model,20,-145.8381,+2.0439,-1.6517,+3.6956,ENERGY_OK,500,136
+N20_train,20,-146.4751,+2.0120,-1.6710,+3.6830,ENERGY_OK,500,132
+N23_model,23,-166.4913,+2.0970,-1.6954,+3.7924,ENERGY_OK,500,178
+N23_train,23,-160.3580,+2.3637,-1.8216,+4.1853,ENERGY_OK,500,133
+,,
+Total,8 structures,,,,,2 FULL + 6 ENERGY_OK,,886 min (14.8 hr)

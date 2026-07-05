@@ -1,0 +1,1 @@
+Fig 3: MAIN FIGURE. Relaxation efficiency. Model-generated structures require 28-47% fewer BFGS steps than random structures to converge. Error bars show ±1σ.

@@ -1,0 +1,6 @@
+size,13,17,20,23
+model_good_pct,95,88,100,95
+random_good_pct,49,32,23,7
+good_ratio,1.9387755102040816,2.75,4.3478260869565215,13.571428571428571
+model_collapse,0,8,0,2
+random_collapse,25,38,45,50

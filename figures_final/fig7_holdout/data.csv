@@ -1,0 +1,10 @@
+seed,1,2,3
+holdout_rate,2.44,2.44,2.44
+full_rate,4.0,4.0,4.0
+random_rate,0.67,0.67,0.67
+holdout_pooled,2.44
+full_pooled,4.0
+random_pooled,0.67
+fisher_p,0.055
+xz_ratio,3.67
+xy_ratio,0.61

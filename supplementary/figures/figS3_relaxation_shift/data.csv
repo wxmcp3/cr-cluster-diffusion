@@ -1,0 +1,12 @@
+panel,description,values
+a,gen_sp_eV,-0.5800
+a,gen_rlx_eV,-1.6041
+a,train_sp_eV,-0.6000
+a,train_rlx_eV,-1.7968
+a,shift_gen_eV,-1.0241
+a,shift_train_eV,-1.1968
+b,size,"[13, 17, 20, 23]"
+b,gen_sp_est,"['-0.56', '-0.58', '-0.81', '-1.03']"
+b,gen_rlx_mean,"['-1.6041', '-1.5897', '-1.6230', '-1.6442']"
+b,train_sp_est,"['-0.60', '-0.81', '-1.04', '-1.21']"
+b,train_rlx_best,"['-1.7968', '-1.7284', '-1.6710', '-1.6976']"

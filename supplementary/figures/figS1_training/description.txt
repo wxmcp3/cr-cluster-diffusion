@@ -1,0 +1,11 @@
+Fig S1: Training curves for the main Cr diffusion model (cfg_cr_2097_nf256_l6).
+
+(a) Training loss (NLL) over 2,000 epochs. Blue dots: per-epoch loss. Dark line: 20-epoch moving average. Loss drops from 108.6 (epoch 0) to 3.15 (final, MA20=3.15), showing stable convergence after rapid initial decrease.
+
+(b) Validation NLL measured every 100 epochs. Initially high (1380 at epoch 0), drops rapidly then fluctuates with final value 186 at epoch 1999.
+
+(c) Zoomed training loss (epoch 10-2000) showing stable training after initial rapid decrease.
+
+(d) Generation quality: median coordination number (CN) of MACE-relaxed sampled structures during training (measured every 500 epochs). Note: training-time CN measurement used incorrect metallic radii, yielding CN=0.0 at all checkpoints. Correct post-training evaluation using fixed 3.2A cutoff yields CN=5.29 (see test_cn_relaxation.py).
+
+Hardware: NVIDIA RTX 4070 SUPER (12GB), training time ~2-3 hours for 2,000 epochs on 2,097 structures.
